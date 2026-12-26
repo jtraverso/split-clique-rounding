@@ -1,0 +1,10 @@
+Transition.fixedFinite {p t : ℕ} (hp : 4 ≤ p) (ht : 1 ≤ t) (tp : t ≤ p) :
+  Transition.base p ≤ Transition.cost p (p ^ 2 + t) + ↑p ^ 4 * (↑p ^ 4 / (4 * ↑t) + 3 * ↑(Transition.classes p))
+'Transition.fixedFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transition.fixedOffset (t : ℕ) (ht : 1 ≤ t) (y : ℝ) :
+  y < 1 - 1 / (2 * ↑t) → ∀ᶠ (n : ℕ) in atTop, y < Transition.pk n (Transition.R n + t) / Transition.edges n
+'Transition.fixedOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transition.floorRoot : Tendsto (fun n => Transition.pk n n.sqrt / Transition.edges n) atTop (𝓝 1)
+'Transition.floorRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transition.supportLimit : Tendsto (fun n => ↑(sop (Transition.witnessGraph n)) / Transition.edges n) atTop (𝓝 1)
+'Transition.supportLimit' depends on axioms: [propext, Classical.choice, Quot.sound]

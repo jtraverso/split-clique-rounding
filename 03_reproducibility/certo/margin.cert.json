@@ -1,0 +1,36 @@
+{
+  "schema": 5,
+  "kind": "polynomial_nonneg",
+  "solver_free": true,
+  "note_key": "cert.note.polynomial_nonneg",
+  "note_args": {},
+  "note": "A polynomial >= 0 on a box, cut by a region: Bernstein coefficients on every leaf of a subdivision, with constant multipliers of the region's conditions -- or the point where it is negative.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-26T11:20:51+00:00",
+    "spec_path": "margin.py",
+    "spec_sha256": "3edaa1969feadf4f28cc4ee87c6030fa28d87604a4c5ea74298eca98e8553758"
+  },
+  "payload": {
+    "parameters": [
+      "x"
+    ],
+    "poly": {
+      "0": "47/64",
+      "1": "-2",
+      "2": "-3",
+      "3": "-2",
+      "4": "-4"
+    },
+    "box": {
+      "x": [
+        "0",
+        "1/4"
+      ]
+    },
+    "region": {},
+    "title": "Twice x^4 times W(R+1)-s-R is at least 17/64",
+    "holds": true,
+    "tree": null
+  }
+}

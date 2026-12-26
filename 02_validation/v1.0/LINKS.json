@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-26",
+  "fields": [
+    "source",
+    "status",
+    "destination",
+    "content_type"
+  ],
+  "bibliography": [
+    [
+      "https://ordman.net/MathResearch/CEOClique_Parts.pdf",
+      200,
+      "https://ordman.net/MathResearch/CEOClique_Parts.pdf",
+      "application/pdf"
+    ],
+    [
+      "https://doi.org/10.19086/aic.2026.9",
+      200,
+      "https://www.advancesincombinatorics.com/article/169948-clique-covers-and-decompositions-of-cliques-of-graphs",
+      "text/html"
+    ],
+    [
+      "https://doi.org/10.5281/zenodo.24408988",
+      200,
+      "https://zenodo.org/records/24408988",
+      "text/html"
+    ],
+    [
+      "https://cs.uwaterloo.ca/~dstinson/papers/J127.pdf",
+      200,
+      "https://cs.uwaterloo.ca/~dstinson/papers/J127.pdf",
+      "application/pdf"
+    ],
+    [
+      "https://arxiv.org/abs/2410.22607v2",
+      200,
+      "https://arxiv.org/abs/2410.22607v2",
+      "text/html"
+    ],
+    [
+      "https://doi.org/10.1016/0012-365X(86)90173-1",
+      200,
+      "https://linkinghub.elsevier.com/retrieve/pii/0012365X86901731",
+      "text/html"
+    ],
+    [
+      "https://www.renyi.hu/~p_erdos/1948-01.pdf",
+      200,
+      "https://www.renyi.hu/~p_erdos/1948-01.pdf",
+      "application/pdf"
+    ],
+    [
+      "https://documents.uow.edu.au/~jennie/WEBPDF/120_1988.pdf",
+      200,
+      "https://documents.uow.edu.au/~jennie/WEBPDF/120_1988.pdf",
+      "application/pdf"
+    ],
+    [
+      "https://arxiv.org/abs/1606.00697",
+      200,
+      "https://arxiv.org/abs/1606.00697",
+      "text/html"
+    ],
+    [
+      "https://pypi.org/project/certo-math/0.40.0/",
+      200,
+      "https://pypi.org/project/certo-math/0.40.0/",
+      "text/html"
+    ],
+    [
+      "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/127b50e33f6033e2147921167a117af96d9ba4ea",
+      200,
+      "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/127b50e33f6033e2147921167a117af96d9ba4ea",
+      "text/html"
+    ]
+  ],
+  "record": [
+    "https://api.crossref.org/works/10.19086/aic.2026.9",
+    200,
+    "https://api.crossref.org/works/10.19086/aic.2026.9",
+    "application/json"
+  ],
+  "scope": "Public references and the Crossref record for Balogh et al. The DOI of this edition is checked separately."
+}

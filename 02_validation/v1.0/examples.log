@@ -1,0 +1,16 @@
+PASS R=16, q=3, s=85, v=255, n0=340, m0=32640
+  linear blocks=255, p_R <= 1870
+  quadratic blocks=120, p_(R+1) = 16015
+  mixed bound gives p_(R+1) >= 16015
+PASS R=64, q=7, s=585, v=4095, n0=4680, m0=8386560
+  linear blocks=4095, p_R <= 119340
+  quadratic blocks=2016, p_(R+1) = 4179501
+  mixed bound gives p_(R+1) >= 4179501
+PASS R=25, q=4, s=156, v=624, n0=780, m0=195000
+  linear blocks=624, p_R <= 7020
+  quadratic blocks=288, p_(R+1) <= 100284
+  mixed bound gives p_(R+1) >= 96396
+PASS R=49, q=6, s=400, v=2400, n0=2800, m0=2881200
+  linear blocks=2400, p_R <= 53200
+  quadratic blocks=1152, p_(R+1) <= 1463152
+  mixed bound gives p_(R+1) >= 1433776

@@ -1,0 +1,313 @@
+8e4823e7235a6aea1c6e22edb3f707c019843d201bb3d0972720f180ce606cdb GraphBase/Clique/Partition.lean
+6b248a58a12fb9acfc7e64a34c5396b59f9d6a235f8aeb7ad0b91b3d1018d331 PrimeNumberTheoremAnd/Sobolev.lean
+64320b59ab1fffaf48869059bb031e47cca03c4651bb2ad7b803602698496a95 PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean
+6a4ffcc74487ddfa85ce0c9ce4aa6f53afd07e69e37a45b520255444742161ec PrimeNumberTheoremAnd/Mathlib/Analysis/Asymptotics/Asymptotics.lean
+ce218cf7525ac77f0c7b84191add402642240d9e131e0d5a9efbb6a661e0c7c7 PrimeNumberTheoremAnd/Fourier.lean
+1a218f3eba4052044ca8b43d618939a42ddd8582fc0c1b82e102a86814cf384e GraphBase/Clique/CliqueSets.lean
+df7d986e0414853f85890f788b0e37f3e4d64710a3e79a90611f27686e6ba677 Support/Base.lean
+d5c09157c54ae6d553c9cd8b9d41829e532ab2fb0bb08f66ea6e5edfb892372b PrimeNumberTheoremAnd/SmoothExistence.lean
+08a95a7ace955686ffe24dfbe79b526e0a41d0c3849802d41d49ea67d3a891ec PrimeNumberTheoremAnd/Wiener.lean
+eb8f48f89e6861d2f38671ce78498a1ba1cdd172aad9879654bb2be211b68a49 GapExtremal/Defs.lean
+c04a4e4ac2fdf489c87ca3b72e9aaf9659e191844fa401af3be401a19a47e5e2 Support/Dual.lean
+2366b9284eafcba90fdaca7cc7a6c320fac9e424a1db429ecd1f9cc275825849 Support/Primal.lean
+eee997e3eb673341f98b77560d8cbdddd4f003cd38c326c3b33987a3dfa69701 Support/Rank.lean
+1e9cbc93c4f7b88bd88f3b1afbb8ee7f9f55d283d419bb18cd46e2c0f27eb335 Support/Fill.lean
+47e4e2dee9435e15d89d6a41f8080d9ddfd8f354273fce3e57cf8e1c771ab628 Transition/Mixed.lean
+d99c3a87d44a185e15142b5f4c48b81222d2ec5bc895370d4520b6e1a872d294 Transition/Words.lean
+b3a9c1ba2b81b58d07627be6954fdf7a117f8c28fdcf1ffc27c045c103d93ea8 GapExtremal/Count.lean
+ddf0172710b749bf1ad2282a42ddc948b1ac5668330e37c2cb98b335948bd3a8 Support/Face.lean
+0e5e535dd0070bb82b4c28d46de1e03264ee1af40522c974ec43a45cf5f0aebb Transition/Orders.lean
+d9c7fa890e534c93d21524c6a5135cc643e123e56df39dccf690fe7c1cd3c46e Support/Cost.lean
+ac79f9f3da81f67bd017952a3df4c951d5ff0e979f83e75145878c112aca433c Support/Pad.lean
+8d5907f6e27b017ef0c52df8f1fe75826245ee42cffb51594a4c58012a294824 Support.lean
+b49cc8bb54860014d00b96f3254117aec8e1935a251227b1267ea7637fd7d941 Transition/Blocks.lean
+3e75a3647d1160d57d69d85b3ee2994ff13c55a965c5c7bf20bb3735b9e8517a Transition/Design.lean
+23b28c48de1e7d13c9f2f5399d4ae71ddd9620cb5ca47a4aefda6f0868fe5dcc Transition/Net.lean
+6a94f07008a31e18124809e8ffd347c19978cee327dfafa8d114f956655459c2 Transition/Lower.lean
+a93168af84ff66d2fa4a26798c6bfce0b9a303d50df9f0e049a0f7df30fdd80b Transition/Bounds.lean
+c37532ff2b324eee6ba531cc9c8c4be7be630aff82e99c488d2612eb56afdfa5 Transition/Limits.lean
+de8ace7ab89f6c928e6b59bc770736c878249ad16ab9438134e659ec0ae9fe9c Transition/Rigidity.lean
+18fb2f57bf396bb115c7ccf2318df6a7957e8b1949527d74139ac1e3eb078482 Transition/Physical.lean
+766d48b7be367e440c7823ffb731ea8c17fae456eb02bde9f88b927a2c09c820 Transition/Profile.lean
+4453365e0c80bff3cf82453aa328601f3a8a9346e7c58e7858e9b2534ee52f41 Transition/Identity.lean
+aacaafe2b52bf87678b031fad1af8b307925e10cf51b845bc8177f9ea6f7d6be Transition.lean
+467d2e59aaaa4080dc1b6252d21830296a7fec6f28866c5c719ce913f01e4f3b Audit.lean
+27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd lean-toolchain
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support 0 
+GraphBase/Clique/Partition 0 
+PrimeNumberTheoremAnd/Sobolev 0 
+PrimeNumberTheoremAnd/Mathlib/Analysis/Asymptotics/Asymptotics 0 
+GraphBase/Clique/CliqueSets 0 
+Support/Base 0 
+PrimeNumberTheoremAnd/Fourier 0 
+PrimeNumberTheoremAnd/SmoothExistence 0 
+GapExtremal/Defs 0 GapExtremal/Defs.lean:39:23: warning: Variable name `u` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _u
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+GapExtremal/Defs.lean:39:28: warning: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+GapExtremal/Defs.lean:41:0: warning: automatically included section variable(s) unused in theorem `GapExtremal.mem_cliqueSets_iff_isClq`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+Support/Dual 0 
+PrimeNumberTheoremAnd/Wiener 0 
+Support/Primal 0 
+Support/Rank 0 
+Support/Fill 0 
+Transition/Mixed 0 'SplitSupport.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitSupport.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Transition/Words 0 
+Support/Face 0 
+GapExtremal/Count 0 GapExtremal/Count.lean:36:0: warning: automatically included section variable(s) unused in theorem `GapExtremal.isClq_pair`:
+  [Fintype V]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+GapExtremal/Count.lean:46:0: warning: automatically included section variable(s) unused in theorem `GapExtremal.mem_cliques`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+GapExtremal/Count.lean:50:0: warning: automatically included section variable(s) unused in theorem `GapExtremal.isClq_of_sub`:
+  [Fintype V]
+  [DecidableEq V]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+GapExtremal/Count.lean:53:0: warning: automatically included section variable(s) unused in theorem `GapExtremal.pair_of_card_two`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+Transition/Orders 0 'WeakPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Support/Pad 0 
+Support/Cost 0 
+Support 0 
+Transition/Blocks 0 
+Transition/Net 0 
+Transition/Lower 0 
+Transition/Design 0 
+Transition/Rigidity 0 
+Transition/Bounds 0 
+Transition/Limits 0 
+Transition/Profile 0 
+Transition/Physical 0 
+Transition/Identity 0 
+Transition 0 
+Audit 0 'Note.mh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.mc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.th' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.tc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.hc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.tcard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Hcl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Tcl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.occ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.exactEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.posB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.edgeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Hsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.lowRestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.restrictedValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.allOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.pairCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.coreBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.hostStats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.fractional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.uniquePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.coreCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.starprop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.bigPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.bigCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.aForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.aPack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.mo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.co' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.lc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.oi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.li' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.eqLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.toOld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.atOld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.atLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.atPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.liftOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.dis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.padCP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.padFrac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.oldOpt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.padRes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.Pad.padSop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.marg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.xn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.rankBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.splitConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapExtremal.sum_choose_of_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleGraph.fracCliquePartitionNumber_eq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SimpleGraph.cliquePartitionNumber_eq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Note.optimal : {W : Type} → [Fintype W] → [DecidableEq W] → SimpleGraph W → Finset W → Prop :=
+fun {W} [Fintype W] [DecidableEq W] g Q =>
+  ∃ y, g.IsFracCliquePartition y ∧ ∑ A, y A = g.fracCliquePartitionNumber ∧ 0 < y Q
+def Note.restricted : {W : Type} → [Fintype W] → [DecidableEq W] → SimpleGraph W → Finset (Finset W) → Prop :=
+fun {W} [Fintype W] [DecidableEq W] g P => g.IsCliquePartition P ∧ ∀ Q ∈ P, Q.card = 2 ∨ Note.optimal g Q
+def Note.sop : {W : Type} → [Fintype W] → [DecidableEq W] → SimpleGraph W → ℕ :=
+fun {W} [Fintype W] [DecidableEq W] g => sInf {k | ∃ P, Note.restricted g P ∧ P.card = k}
+Note.allOrders {ε : ℝ} (he : 0 < ε) :
+  ∃ n₀,
+    ∀ n ≥ n₀,
+      ∃ q r,
+        ∃ (hq : 2 ≤ q),
+          Fintype.card (Note.W q r) = n ∧
+            Note.Split (Note.graph hq r) ∧
+              (Note.graph hq r).Connected ∧
+                |↑(Note.sop (Note.graph hq r)) / ↑(GapExtremal.E2 (Note.graph hq r)) - 1| < ε ∧
+                  |(↑(Note.graph hq r).cliquePartitionNumber - (Note.graph hq r).fracCliquePartitionNumber) / ↑n - 1| <
+                    ε
+'Transition.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.pricePad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.start_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.exactEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.exactFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.design' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.paramEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.coreCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.packingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.cPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.invC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.classSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.fracSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.linLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.quadLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.capLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.goodPar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.lowCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.propD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.essential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.tailBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitSupport.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitSupport.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.splitConnected' depends on axioms: [propext, Quot.sound]
+'Transition.graphData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.root_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.rootTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.parTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.parSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.equalSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.invTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.rootRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.leafSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.edgeLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.cpLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.gapLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.midCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.highCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitSupport.mixedSavings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitSupport.rigidSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplitSupport.rigidIncidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.oneCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.wordSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.linearSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.quadSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.badCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.goodCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.scale'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.squareScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.c2Pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.normPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transition.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeakPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Transition.allow : {X : Type} → [Fintype X] → [DecidableEq X] → SimpleGraph X → ℕ → Finset X → Prop :=
+fun {X} [Fintype X] [DecidableEq X] g k Q => Q.card = 2 ∨ Note.optimal g Q ∨ k ≤ Q.card ∧ ∃ D, Note.optimal g D ∧ Q ⊆ D
+def Transition.legal : {X : Type} → [Fintype X] → [DecidableEq X] → SimpleGraph X → ℕ → Finset (Finset X) → Prop :=
+fun {X} [Fintype X] [DecidableEq X] g k P => g.IsCliquePartition P ∧ ∀ Q ∈ P, Transition.allow g k Q
+def Transition.price : {X : Type} → [Fintype X] → [DecidableEq X] → SimpleGraph X → ℕ → ℕ :=
+fun {X} [Fintype X] [DecidableEq X] g k => sInf {n | ∃ P, Transition.legal g k P ∧ P.card = n}
+def Transition.witnessGraph : (n : ℕ) → SimpleGraph (Transition.Vert n) :=
+fun n => if h : 4 ≤ Transition.parameter n then Transition.net ⋯ ⋯ (Transition.remain n) else ⊥
+def Transition.pk : ℕ → ℕ → ℝ :=
+fun n k => ↑(Transition.price (Transition.witnessGraph n) k)
+Transition.transition :
+  (∀ᶠ (n : ℕ) in Filter.atTop,
+      Fintype.card (Transition.Vert n) = n ∧
+        Note.Split (Transition.witnessGraph n) ∧ (Transition.witnessGraph n).Connected) ∧
+    Filter.Tendsto (fun n => ↑(Transition.R n) ^ 2 / ↑n) Filter.atTop (nhds 1) ∧
+      Filter.Tendsto (fun n => Transition.edges n / ↑n ^ 2) Filter.atTop (nhds (1 / 2)) ∧
+        Filter.Tendsto (fun n => Transition.cp n / ↑n) Filter.atTop (nhds 1) ∧
+          Filter.Tendsto (fun n => (Transition.cp n - Transition.frac n) / ↑n) Filter.atTop (nhds 1) ∧
+            Filter.Tendsto (fun n => Transition.pk n (Transition.R n) / Transition.edges n) Filter.atTop (nhds 0) ∧
+              Filter.Tendsto (fun n => Transition.pk n (Transition.R n + 1) / Transition.edges n) Filter.atTop
+                  (nhds (1 / 2)) ∧
+                ∀ (t : ℕ → ℕ),
+                  Filter.Tendsto t Filter.atTop Filter.atTop →
+                    Filter.Tendsto (fun n => Transition.pk n (Transition.R n + t n) / Transition.edges n) Filter.atTop
+                      (nhds 1)
+Transition.jump :
+  Filter.Tendsto (fun n => (Transition.pk n (Transition.R n + 1) - Transition.pk n (Transition.R n)) / ↑n ^ 2)
+    Filter.atTop (nhds (1 / 4))
+
+PASS 147 axiom queries, only foundational axioms

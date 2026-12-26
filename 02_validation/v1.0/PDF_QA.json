@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "documents": {
+    "support-en": {
+      "pages": 11,
+      "fonts_embedded": 16,
+      "distinct_targets": 15,
+      "zip_copies": 1,
+      "pdf_sha256": "630356693db0bc0ec3fc3068f82d61d7527667e1b7fbb4eda191a5459e0835a9",
+      "compilations": 2
+    },
+    "support-es": {
+      "pages": 11,
+      "fonts_embedded": 16,
+      "distinct_targets": 15,
+      "zip_copies": 1,
+      "pdf_sha256": "ae5d04b566ac510b21f141cbdffbc1864f063833fea4d881a1fb0d62a32f9384",
+      "compilations": 2
+    },
+    "ledger-en": {
+      "pages": 2,
+      "fonts_embedded": 9,
+      "distinct_targets": 4,
+      "zip_copies": 0,
+      "pdf_sha256": "a3137be5a928435b71764ad1a5c68c1c6ec58c60f20a4b4b72a77e780351f1f0",
+      "compilations": 2
+    },
+    "ledger-es": {
+      "pages": 2,
+      "fonts_embedded": 9,
+      "distinct_targets": 4,
+      "zip_copies": 0,
+      "pdf_sha256": "37a5c4109e39805474b95aad97e5c73bb4d7a2136ef22d6aeb26c56d73c64d6d",
+      "compilations": 2
+    }
+  },
+  "inspected_pages": 26,
+  "visual_review": "All pages rendered at scale 1.25. Contact sheets and enlarged views reviewed. Final pixel data compared against reviewed renderings. URLs compared with source targets. Embedded sources byte-checked. Fontconfig diagnostic recorded in the TeX logs.",
+  "render_engine": "PyMuPDF 1.28.2",
+  "rgb_sha256": {
+    "support-en": [
+      "362f2fab733e4a191b7e05fbc6aada328d242941cc860c8a859a48f2b32863e7",
+      "f188ecbc8eee32c7330fab0e686309411b4c693c59b40abc2413fbdc01d57256",
+      "2a512d3e0d8bbd95cbcdf7e55a8f57ebeff85d35d1e01679413372c888e6a285",
+      "073823230490da762de4c50276b6ebeaeb3d61fb16022c4d69d5caea65f5f484",
+      "03f5a349e72738ebed243ea06f3c6b05c8bed4d880d11311382c49c72620fcfc",
+      "da55f308a7c381a51259cb722572aab71f086fb93c0bbd3bb7d4069bc54fdc90",
+      "1165716452646a9262fa631757601715aa54682a953f78ba99bb3cfca870ce30",
+      "b1aea9cdf8163a5b699aaee58f460fd05adf44d999431d00d3f9ae161676b289",
+      "a0cd8210859f0e9dbfc092292223df06a201b20dabb5bc98f1f802ad2618ce61",
+      "f2dbedf785d310f8680b0b49388ff87ea5a759ee14b88fe053435283b919e691",
+      "3c9967828aac03f4b94223ed64b7bc615b791d33071c1fe12a7a5051ed588756"
+    ],
+    "support-es": [
+      "7204db0a0465e561c03d950a2256d57b2c0afd6ce09b9589447c39cef5169112",
+      "423e4a2ec97636c30ae65b2a13e315f2c7cc77602a6b22ed547f927ee20d1e54",
+      "49c67878f845669d2cb36cbccee8397b2d1c396f610f3a22bad9852b0e7fb39d",
+      "d637d21daba4a1b92cc4251f4bfd15013922e6c253b9d9a21280fea1d63cbd21",
+      "f83b3298bfdb882db313eb28c7927d4dc6b70973b709c5bcfd5e80e287d27730",
+      "4cbf27a9b86ff004f853de5545435edde1445cba2633c09d95d681b7b509b2b5",
+      "5fee2b4c8617a9a6da0cd33608491a5cc941eba6e0b8f3fda4679a70e5376f0c",
+      "cc1ac29e94773b942897f994d0b2c578fa2a02b2763737882600174bf1bf2026",
+      "fac817007e0a24ff28cf10f78b16e1359109a3c52d6efaea67192a28f64453cf",
+      "b1530bc98f59a1a6b2a734fc5d82c9d8685784f35eb51c25925006e96d4c19c1",
+      "83072d94a8c83b6bcc9869fba4c8769ea33fbf72da1f6ffa28eabe4996676900"
+    ],
+    "ledger-en": [
+      "94d035c69b4b386a8c9223b50a1ccd06371eeb76f46f0014699b02dcac1007a1",
+      "220cb10ddf1eb2edbcae337a3a75cf79af87bde9e8f2e3485ea3a361ee0e0c5c"
+    ],
+    "ledger-es": [
+      "c0bf04b9f1aecd78fc274b6f392f811410b1595362eeb30702b5a96240538db9",
+      "4ec7806c0ea7e8e6633ee6760e061baf9653c7e3b579ab6039d1944a6ef18fed"
+    ]
+  }
+}

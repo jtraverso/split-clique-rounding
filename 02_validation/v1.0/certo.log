@@ -1,0 +1,2 @@
+valid	complete	polynomial_nonneg	e32e6d15bd7c8501	margin.cert.json	-4*x^4 - 2*x^3 - 3*x^2 - 2*x + 47/64 >= 0 for x in [0, 1/4]
+valid	complete	polynomial_nonneg	9ff3ca5785698061	cubic.cert.json	-x^3 - 3*x^2 + 4*x >= 0 for x in [0, 1]

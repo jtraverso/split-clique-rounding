@@ -1,0 +1,322 @@
+⚠ [1322/1367] Replayed Transition.Mixed
+warning: Transition\Mixed.lean: imports `Mathlib.Algebra.Order.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Mixed.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Mixed.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Mixed.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Transition/Mixed.lean:92:0: 'SplitSupport.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transition/Mixed.lean:93:0: 'SplitSupport.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [1371/1434] Replayed Support.Base
+warning: Support\Base.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Support\Base.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Support\Base.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Support\Base.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Support\Base.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Support\Base.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Support\Base.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [1719/1772] Replayed Support.Rank
+warning: Support\Rank.lean: imports `Mathlib.LinearAlgebra.Dimension.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Support\Rank.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [1721/1772] Replayed GapExtremal.Defs
+warning: GapExtremal/Defs.lean:39:23: Variable name `u` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _u
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GapExtremal/Defs.lean:39:28: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GapExtremal/Defs.lean:41:0: automatically included section variable(s) unused in theorem `GapExtremal.mem_cliqueSets_iff_isClq`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3171/3197] Replayed GapExtremal.Count
+warning: GapExtremal/Count.lean:36:0: automatically included section variable(s) unused in theorem `GapExtremal.isClq_pair`:
+  [Fintype V]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GapExtremal/Count.lean:46:0: automatically included section variable(s) unused in theorem `GapExtremal.mem_cliques`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GapExtremal/Count.lean:50:0: automatically included section variable(s) unused in theorem `GapExtremal.isClq_of_sub`:
+  [Fintype V]
+  [DecidableEq V]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GapExtremal/Count.lean:53:0: automatically included section variable(s) unused in theorem `GapExtremal.pair_of_card_two`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3172/3197] Replayed Support.Cost
+warning: Support\Cost.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3174/3197] Replayed Support
+warning: Support.lean: imports `Mathlib.Data.Nat.Find` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Support.lean: imports `Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3179/3197] Replayed Transition.Words
+warning: Transition\Words.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Words.lean: imports `Mathlib.Algebra.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Words.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Words.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Words.lean: imports `Mathlib.Data.Fintype.Option` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Words.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Words.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Words.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Words.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Words.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Words.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3180/3197] Replayed Transition.Design
+warning: Transition\Design.lean: imports `Mathlib.FieldTheory.Finite.GaloisField` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4009/4041] Replayed PrimeNumberTheoremAnd.Mathlib.Analysis.Asymptotics.Asymptotics
+warning: PrimeNumberTheoremAnd\Mathlib\Analysis\Asymptotics\Asymptotics.lean: imports `Mathlib.Analysis.Asymptotics.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Mathlib\Analysis\Asymptotics\Asymptotics.lean: imports `Mathlib.Topology.Order.Compact` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4011/4041] Replayed PrimeNumberTheoremAnd.Sobolev
+warning: PrimeNumberTheoremAnd\Sobolev.lean: imports `Mathlib.Analysis.Calculus.Deriv.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Sobolev.lean: imports `Mathlib.Analysis.Distribution.SchwartzSpace.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Sobolev.lean: imports `Mathlib.Order.Filter.ZeroAndBoundedAtFilter` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4012/4041] Replayed PrimeNumberTheoremAnd.Fourier
+warning: PrimeNumberTheoremAnd\Fourier.lean: imports `Mathlib.Analysis.Distribution.SchwartzSpace.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Fourier.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Fourier.lean: imports `Mathlib.Topology.ContinuousMap.Bounded.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Fourier.lean: imports `Mathlib.Order.Filter.ZeroAndBoundedAtFilter` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Fourier.lean: imports `Mathlib.Analysis.Fourier.FourierTransformDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4014/4041] Replayed PrimeNumberTheoremAnd.Mathlib.Algebra.Notation.Support
+warning: PrimeNumberTheoremAnd\Mathlib\Algebra\Notation\Support.lean: imports `Mathlib.Algebra.Notation.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4015/4041] Replayed PrimeNumberTheoremAnd.SmoothExistence
+warning: PrimeNumberTheoremAnd\SmoothExistence.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\SmoothExistence.lean: imports `Mathlib.Tactic.Bound` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4031/4041] Replayed PrimeNumberTheoremAnd.Wiener
+warning: PrimeNumberTheoremAnd\Wiener.lean: imports `Mathlib.Analysis.Fourier.RiemannLebesgueLemma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Wiener.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Wiener.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Wiener.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Wiener.lean: imports `Mathlib.NumberTheory.LSeries.PrimesInAP` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Wiener.lean: imports `Mathlib.NumberTheory.MulChar.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Wiener.lean: imports `Mathlib.Topology.EMetricSpace.BoundedVariation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNumberTheoremAnd\Wiener.lean: imports `Mathlib.Analysis.Convolution` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4032/4041] Replayed Transition.Orders
+warning: Transition\Orders.lean: imports `Mathlib.Data.Nat.Find` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transition\Orders.lean: imports `Mathlib.Data.Nat.Prime.Infinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Transition/Orders.lean:77:0: 'WeakPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transition/Orders.lean:78:0: 'Transition.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4038/4041] Replayed Consequences
+info: Consequences.lean:124:0: Transition.fixedFinite {p t : ℕ} (hp : 4 ≤ p) (ht : 1 ≤ t) (tp : t ≤ p) :
+  Transition.base p ≤ Transition.cost p (p ^ 2 + t) + ↑p ^ 4 * (↑p ^ 4 / (4 * ↑t) + 3 * ↑(Transition.classes p))
+info: Consequences.lean:125:0: 'Transition.fixedFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consequences.lean:126:0: Transition.fixedOffset (t : ℕ) (ht : 1 ≤ t) (y : ℝ) :
+  y < 1 - 1 / (2 * ↑t) → ∀ᶠ (n : ℕ) in atTop, y < Transition.pk n (Transition.R n + t) / Transition.edges n
+info: Consequences.lean:127:0: 'Transition.fixedOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consequences.lean:128:0: Transition.floorRoot : Tendsto (fun n => Transition.pk n n.sqrt / Transition.edges n) atTop (𝓝 1)
+info: Consequences.lean:129:0: 'Transition.floorRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Consequences.lean:130:0: Transition.supportLimit : Tendsto (fun n => ↑(sop (Transition.witnessGraph n)) / Transition.edges n) atTop (𝓝 1)
+info: Consequences.lean:131:0: 'Transition.supportLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4040/4041] Replayed Audit
+info: Audit.lean:2:0: 'Note.mh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:3:0: 'Note.mc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:4:0: 'Note.th' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:5:0: 'Note.tc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:6:0: 'Note.hc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:7:0: 'Note.tcard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:8:0: 'Note.Hcl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:9:0: 'Note.Tcl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:10:0: 'Note.occ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:11:0: 'Note.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:12:0: 'Note.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:13:0: 'Note.exactEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:14:0: 'Note.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:15:0: 'Note.posB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:16:0: 'Note.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:17:0: 'Note.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:18:0: 'Note.edgeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:19:0: 'Note.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:20:0: 'Note.Hsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:21:0: 'Note.lowRestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:22:0: 'Note.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:23:0: 'Note.restrictedValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:24:0: 'Note.allOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:25:0: 'Note.pairCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:26:0: 'Note.coreBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:27:0: 'Note.hostStats' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:28:0: 'Note.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:29:0: 'Note.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:30:0: 'Note.fractional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:31:0: 'Note.support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:32:0: 'Note.uniquePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:33:0: 'Note.code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:34:0: 'Note.coreCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:35:0: 'Note.starprop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:36:0: 'Note.bigPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:37:0: 'Note.bigCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:38:0: 'Note.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:39:0: 'Note.aForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:40:0: 'Note.aPack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:41:0: 'Note.Pad.mo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:42:0: 'Note.Pad.no' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:43:0: 'Note.Pad.co' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:44:0: 'Note.Pad.lc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:45:0: 'Note.Pad.oi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:46:0: 'Note.Pad.li' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:47:0: 'Note.Pad.sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:48:0: 'Note.Pad.eqLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:49:0: 'Note.Pad.toOld' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:50:0: 'Note.Pad.atOld' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:51:0: 'Note.Pad.atLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:52:0: 'Note.Pad.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:53:0: 'Note.Pad.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:54:0: 'Note.Pad.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:55:0: 'Note.Pad.atPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:56:0: 'Note.Pad.liftOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:57:0: 'Note.Pad.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:58:0: 'Note.Pad.dis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:59:0: 'Note.Pad.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:60:0: 'Note.Pad.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:61:0: 'Note.Pad.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:62:0: 'Note.Pad.padCP' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:63:0: 'Note.Pad.padFrac' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:64:0: 'Note.Pad.oldOpt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:65:0: 'Note.Pad.padRes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:66:0: 'Note.Pad.padSop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:67:0: 'Note.marg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:68:0: 'Note.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:69:0: 'Note.xn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:70:0: 'Note.primal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:71:0: 'Note.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:72:0: 'Note.rankBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:73:0: 'Note.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:74:0: 'Note.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:75:0: 'Note.splitConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:76:0: 'Note.formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:77:0: 'Note.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:78:0: 'GapExtremal.sum_choose_of_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:79:0: 'SimpleGraph.fracCliquePartitionNumber_eq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:80:0: 'SimpleGraph.cliquePartitionNumber_eq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:81:0: def Note.optimal : {W : Type} → [Fintype W] → [DecidableEq W] → SimpleGraph W → Finset W → Prop :=
+fun {W} [Fintype W] [DecidableEq W] g Q =>
+  ∃ y, g.IsFracCliquePartition y ∧ ∑ A, y A = g.fracCliquePartitionNumber ∧ 0 < y Q
+info: Audit.lean:82:0: def Note.restricted : {W : Type} → [Fintype W] → [DecidableEq W] → SimpleGraph W → Finset (Finset W) → Prop :=
+fun {W} [Fintype W] [DecidableEq W] g P => g.IsCliquePartition P ∧ ∀ Q ∈ P, Q.card = 2 ∨ Note.optimal g Q
+info: Audit.lean:83:0: def Note.sop : {W : Type} → [Fintype W] → [DecidableEq W] → SimpleGraph W → ℕ :=
+fun {W} [Fintype W] [DecidableEq W] g => sInf {k | ∃ P, Note.restricted g P ∧ P.card = k}
+info: Audit.lean:84:0: Note.allOrders {ε : ℝ} (he : 0 < ε) :
+  ∃ n₀,
+    ∀ n ≥ n₀,
+      ∃ q r,
+        ∃ (hq : 2 ≤ q),
+          Fintype.card (Note.W q r) = n ∧
+            Note.Split (Note.graph hq r) ∧
+              (Note.graph hq r).Connected ∧
+                |↑(Note.sop (Note.graph hq r)) / ↑(GapExtremal.E2 (Note.graph hq r)) - 1| < ε ∧
+                  |(↑(Note.graph hq r).cliquePartitionNumber - (Note.graph hq r).fracCliquePartitionNumber) / ↑n - 1| <
+                    ε
+info: Audit.lean:86:0: 'Transition.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:87:0: 'Transition.pricePad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:88:0: 'Transition.start_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:89:0: 'Transition.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:90:0: 'Transition.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:91:0: 'Transition.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:92:0: 'Transition.exactEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:93:0: 'Transition.exactFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:94:0: 'Transition.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:95:0: 'Transition.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:96:0: 'Transition.design' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:97:0: 'Transition.paramEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:98:0: 'Transition.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:99:0: 'Transition.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:100:0: 'Transition.coreCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:101:0: 'Transition.packingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:102:0: 'Transition.cPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:103:0: 'Transition.poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:104:0: 'Transition.invC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:105:0: 'Transition.classSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:106:0: 'Transition.fracSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:107:0: 'Transition.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:108:0: 'Transition.linLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:109:0: 'Transition.quadLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:110:0: 'Transition.capLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:111:0: 'Transition.goodPar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:112:0: 'Transition.lowCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:113:0: 'Transition.propD' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:114:0: 'Transition.essential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:115:0: 'Transition.tailBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:116:0: 'SplitSupport.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:117:0: 'SplitSupport.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:118:0: 'Transition.splitConnected' depends on axioms: [propext, Quot.sound]
+info: Audit.lean:119:0: 'Transition.graphData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:120:0: 'Transition.root_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:121:0: 'Transition.rootTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:122:0: 'Transition.parTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:123:0: 'Transition.parSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:124:0: 'Transition.equalSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:125:0: 'Transition.invTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:126:0: 'Transition.rootRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:127:0: 'Transition.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:128:0: 'Transition.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:129:0: 'Transition.leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:130:0: 'Transition.leafSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:131:0: 'Transition.edgeLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:132:0: 'Transition.cpLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:133:0: 'Transition.gapLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:134:0: 'Transition.midCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:135:0: 'Transition.highCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:136:0: 'SplitSupport.mixedSavings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:137:0: 'SplitSupport.rigidSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:138:0: 'SplitSupport.rigidIncidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:139:0: 'Transition.oneCol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:140:0: 'Transition.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:141:0: 'Transition.wordSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:142:0: 'Transition.linearSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:143:0: 'Transition.quadSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:144:0: 'Transition.badCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:145:0: 'Transition.goodCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:146:0: 'Transition.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:147:0: 'Transition.scale'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:148:0: 'Transition.squareScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:149:0: 'Transition.c2Pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:150:0: 'Transition.normPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:151:0: 'Transition.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:152:0: 'Transition.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:153:0: 'WeakPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:154:0: def Transition.allow : {X : Type} → [Fintype X] → [DecidableEq X] → SimpleGraph X → ℕ → Finset X → Prop :=
+fun {X} [Fintype X] [DecidableEq X] g k Q => Q.card = 2 ∨ Note.optimal g Q ∨ k ≤ Q.card ∧ ∃ D, Note.optimal g D ∧ Q ⊆ D
+info: Audit.lean:155:0: def Transition.legal : {X : Type} → [Fintype X] → [DecidableEq X] → SimpleGraph X → ℕ → Finset (Finset X) → Prop :=
+fun {X} [Fintype X] [DecidableEq X] g k P => g.IsCliquePartition P ∧ ∀ Q ∈ P, Transition.allow g k Q
+info: Audit.lean:156:0: def Transition.price : {X : Type} → [Fintype X] → [DecidableEq X] → SimpleGraph X → ℕ → ℕ :=
+fun {X} [Fintype X] [DecidableEq X] g k => sInf {n | ∃ P, Transition.legal g k P ∧ P.card = n}
+info: Audit.lean:157:0: def Transition.witnessGraph : (n : ℕ) → SimpleGraph (Transition.Vert n) :=
+fun n => if h : 4 ≤ Transition.parameter n then Transition.net ⋯ ⋯ (Transition.remain n) else ⊥
+info: Audit.lean:158:0: def Transition.pk : ℕ → ℕ → ℝ :=
+fun n k => ↑(Transition.price (Transition.witnessGraph n) k)
+info: Audit.lean:159:0: Transition.transition :
+  (∀ᶠ (n : ℕ) in Filter.atTop,
+      Fintype.card (Transition.Vert n) = n ∧
+        Note.Split (Transition.witnessGraph n) ∧ (Transition.witnessGraph n).Connected) ∧
+    Filter.Tendsto (fun n => ↑(Transition.R n) ^ 2 / ↑n) Filter.atTop (nhds 1) ∧
+      Filter.Tendsto (fun n => Transition.edges n / ↑n ^ 2) Filter.atTop (nhds (1 / 2)) ∧
+        Filter.Tendsto (fun n => Transition.cp n / ↑n) Filter.atTop (nhds 1) ∧
+          Filter.Tendsto (fun n => (Transition.cp n - Transition.frac n) / ↑n) Filter.atTop (nhds 1) ∧
+            Filter.Tendsto (fun n => Transition.pk n (Transition.R n) / Transition.edges n) Filter.atTop (nhds 0) ∧
+              Filter.Tendsto (fun n => Transition.pk n (Transition.R n + 1) / Transition.edges n) Filter.atTop
+                  (nhds (1 / 2)) ∧
+                ∀ (t : ℕ → ℕ),
+                  Filter.Tendsto t Filter.atTop Filter.atTop →
+                    Filter.Tendsto (fun n => Transition.pk n (Transition.R n + t n) / Transition.edges n) Filter.atTop
+                      (nhds 1)
+info: Audit.lean:160:0: Transition.jump :
+  Filter.Tendsto (fun n => (Transition.pk n (Transition.R n + 1) - Transition.pk n (Transition.R n)) / ↑n ^ 2)
+    Filter.atTop (nhds (1 / 4))
+Build completed successfully (4041 jobs).

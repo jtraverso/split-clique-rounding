@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "documents": {
+    "support": {
+      "math_spans": 323,
+      "display_math": 27,
+      "code_spans": 45,
+      "sections": 15
+    },
+    "ledger": {
+      "math_spans": 25,
+      "display_math": 0,
+      "code_spans": 44,
+      "sections": 3
+    }
+  },
+  "method": "Ordered math tokens normalized only inside TeX text labels. Same code spans, section counts, labels, six numbered equations, two numeric rows and eleven references. Additional bilingual reading and visual checks."
+}

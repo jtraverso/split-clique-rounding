@@ -1,0 +1,256 @@
+{
+  "version": "1.0",
+  "date": "2026-12-26",
+  "archive": "split-clique-rounding-lean-v1.0.zip",
+  "sha256": "9bbb3c85653be5c8d015eb09e75902aa2c40b98a9049d15328c46bca53c28040",
+  "source_modules": 35,
+  "members": {
+    "Audit.lean": "467d2e59aaaa4080dc1b6252d21830296a7fec6f28866c5c719ce913f01e4f3b",
+    "Consequences.lean": "4e2231c20a203402f3a4ffe4d9379174450737034426d51dd14ab621c34532b5",
+    "GapExtremal/Count.lean": "b3a9c1ba2b81b58d07627be6954fdf7a117f8c28fdcf1ffc27c045c103d93ea8",
+    "GapExtremal/Defs.lean": "eb8f48f89e6861d2f38671ce78498a1ba1cdd172aad9879654bb2be211b68a49",
+    "GraphBase/Clique/CliqueSets.lean": "1a218f3eba4052044ca8b43d618939a42ddd8582fc0c1b82e102a86814cf384e",
+    "GraphBase/Clique/Partition.lean": "8e4823e7235a6aea1c6e22edb3f707c019843d201bb3d0972720f180ce606cdb",
+    "LICENSE-PNT": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+    "LICENSE-base": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "PNT-SOURCE.md": "5561744fe26b85355e2854d0969ef11c5101609d6710b3988e1d453fe6cdaa84",
+    "PrimeNumberTheoremAnd/Fourier.lean": "ce218cf7525ac77f0c7b84191add402642240d9e131e0d5a9efbb6a661e0c7c7",
+    "PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean": "64320b59ab1fffaf48869059bb031e47cca03c4651bb2ad7b803602698496a95",
+    "PrimeNumberTheoremAnd/Mathlib/Analysis/Asymptotics/Asymptotics.lean": "6a4ffcc74487ddfa85ce0c9ce4aa6f53afd07e69e37a45b520255444742161ec",
+    "PrimeNumberTheoremAnd/SmoothExistence.lean": "d5c09157c54ae6d553c9cd8b9d41829e532ab2fb0bb08f66ea6e5edfb892372b",
+    "PrimeNumberTheoremAnd/Sobolev.lean": "6b248a58a12fb9acfc7e64a34c5396b59f9d6a235f8aeb7ad0b91b3d1018d331",
+    "PrimeNumberTheoremAnd/Wiener.lean": "08a95a7ace955686ffe24dfbe79b526e0a41d0c3849802d41d49ea67d3a891ec",
+    "Support.lean": "8d5907f6e27b017ef0c52df8f1fe75826245ee42cffb51594a4c58012a294824",
+    "Support/Base.lean": "df7d986e0414853f85890f788b0e37f3e4d64710a3e79a90611f27686e6ba677",
+    "Support/Cost.lean": "d9c7fa890e534c93d21524c6a5135cc643e123e56df39dccf690fe7c1cd3c46e",
+    "Support/Dual.lean": "c04a4e4ac2fdf489c87ca3b72e9aaf9659e191844fa401af3be401a19a47e5e2",
+    "Support/Face.lean": "ddf0172710b749bf1ad2282a42ddc948b1ac5668330e37c2cb98b335948bd3a8",
+    "Support/Fill.lean": "1e9cbc93c4f7b88bd88f3b1afbb8ee7f9f55d283d419bb18cd46e2c0f27eb335",
+    "Support/Pad.lean": "ac79f9f3da81f67bd017952a3df4c951d5ff0e979f83e75145878c112aca433c",
+    "Support/Primal.lean": "2366b9284eafcba90fdaca7cc7a6c320fac9e424a1db429ecd1f9cc275825849",
+    "Support/Rank.lean": "eee997e3eb673341f98b77560d8cbdddd4f003cd38c326c3b33987a3dfa69701",
+    "Transition.lean": "aacaafe2b52bf87678b031fad1af8b307925e10cf51b845bc8177f9ea6f7d6be",
+    "Transition/Blocks.lean": "b49cc8bb54860014d00b96f3254117aec8e1935a251227b1267ea7637fd7d941",
+    "Transition/Bounds.lean": "a93168af84ff66d2fa4a26798c6bfce0b9a303d50df9f0e049a0f7df30fdd80b",
+    "Transition/Design.lean": "3e75a3647d1160d57d69d85b3ee2994ff13c55a965c5c7bf20bb3735b9e8517a",
+    "Transition/Identity.lean": "4453365e0c80bff3cf82453aa328601f3a8a9346e7c58e7858e9b2534ee52f41",
+    "Transition/Limits.lean": "c37532ff2b324eee6ba531cc9c8c4be7be630aff82e99c488d2612eb56afdfa5",
+    "Transition/Lower.lean": "6a94f07008a31e18124809e8ffd347c19978cee327dfafa8d114f956655459c2",
+    "Transition/Mixed.lean": "47e4e2dee9435e15d89d6a41f8080d9ddfd8f354273fce3e57cf8e1c771ab628",
+    "Transition/Net.lean": "23b28c48de1e7d13c9f2f5399d4ae71ddd9620cb5ca47a4aefda6f0868fe5dcc",
+    "Transition/Orders.lean": "0e5e535dd0070bb82b4c28d46de1e03264ee1af40522c974ec43a45cf5f0aebb",
+    "Transition/Physical.lean": "18fb2f57bf396bb115c7ccf2318df6a7957e8b1949527d74139ac1e3eb078482",
+    "Transition/Profile.lean": "766d48b7be367e440c7823ffb731ea8c17fae456eb02bde9f88b927a2c09c820",
+    "Transition/Rigidity.lean": "de8ace7ab89f6c928e6b59bc770736c878249ad16ab9438134e659ec0ae9fe9c",
+    "Transition/Words.lean": "d99c3a87d44a185e15142b5f4c48b81222d2ec5bc895370d4520b6e1a872d294",
+    "lake-manifest.json": "7a53045988976073a5789f47a6ddd3f5a4ef5a043f479f662c8b4b4021ff3a32",
+    "lakefile.toml": "a9f5f3012f99e96a801917e7d5cee4d077d1fcbaa936522064829b7440f4d830",
+    "lean-toolchain": "27e73059e3a4d568450f74e39c2f79676c4f8d41373fff15170690f124e3bacd",
+    "replay.py": "dcf1951c0f23456cfcdb514bc3fbd9901b5301edaa14bd0c763c934a177a7d9f"
+  },
+  "imports": {
+    "Audit.lean": [
+      "Transition"
+    ],
+    "GapExtremal/Count.lean": [],
+    "GapExtremal/Defs.lean": [],
+    "GraphBase/Clique/CliqueSets.lean": [],
+    "GraphBase/Clique/Partition.lean": [],
+    "PrimeNumberTheoremAnd/Fourier.lean": [
+      "Mathlib.Analysis.Distribution.SchwartzSpace.Deriv",
+      "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
+      "Mathlib.Topology.ContinuousMap.Bounded.Basic",
+      "Mathlib.Order.Filter.ZeroAndBoundedAtFilter",
+      "Mathlib.Analysis.Fourier.FourierTransformDeriv",
+      "PrimeNumberTheoremAnd.Sobolev"
+    ],
+    "PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support.lean": [
+      "Mathlib.Algebra.Notation.Support"
+    ],
+    "PrimeNumberTheoremAnd/Mathlib/Analysis/Asymptotics/Asymptotics.lean": [
+      "Mathlib.Analysis.Asymptotics.Lemmas",
+      "Mathlib.Topology.Order.Compact"
+    ],
+    "PrimeNumberTheoremAnd/SmoothExistence.lean": [
+      "Batteries.Tactic.Lemma",
+      "Mathlib.Geometry.Manifold.PartitionOfUnity",
+      "Mathlib.Tactic.Bound",
+      "PrimeNumberTheoremAnd.Mathlib.Algebra.Notation.Support"
+    ],
+    "PrimeNumberTheoremAnd/Sobolev.lean": [
+      "Mathlib.Analysis.Calculus.Deriv.Support",
+      "Mathlib.Analysis.Distribution.SchwartzSpace.Deriv",
+      "Mathlib.Order.Filter.ZeroAndBoundedAtFilter"
+    ],
+    "PrimeNumberTheoremAnd/Wiener.lean": [
+      "Mathlib.Analysis.Fourier.RiemannLebesgueLemma",
+      "Mathlib.Analysis.Normed.Group.Tannery",
+      "Mathlib.Analysis.SumIntegralComparisons",
+      "Mathlib.NumberTheory.Chebyshev",
+      "Mathlib.NumberTheory.LSeries.PrimesInAP",
+      "Mathlib.NumberTheory.MulChar.Lemmas",
+      "Mathlib.Topology.EMetricSpace.BoundedVariation",
+      "PrimeNumberTheoremAnd.Mathlib.Analysis.Asymptotics.Asymptotics",
+      "PrimeNumberTheoremAnd.Fourier",
+      "PrimeNumberTheoremAnd.SmoothExistence",
+      "Mathlib.Analysis.Convolution"
+    ],
+    "Support/Base.lean": [
+      "GraphBase.Clique.Partition",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Positivity",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Data.Fintype.BigOperators"
+    ],
+    "Support/Cost.lean": [
+      "Support.Face",
+      "Support.Fill",
+      "Support.Rank",
+      "GapExtremal.Count",
+      "Mathlib.Data.Nat.Choose.Cast"
+    ],
+    "Support/Dual.lean": [
+      "Support.Base"
+    ],
+    "Support/Face.lean": [
+      "Support.Primal",
+      "Support.Dual"
+    ],
+    "Support/Fill.lean": [
+      "Support.Base"
+    ],
+    "Support/Pad.lean": [
+      "Support.Face"
+    ],
+    "Support/Primal.lean": [
+      "Support.Base"
+    ],
+    "Support/Rank.lean": [
+      "Support.Base",
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Basic"
+    ],
+    "Support.lean": [
+      "Support.Pad",
+      "Support.Cost",
+      "Mathlib.Data.Nat.Find",
+      "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected"
+    ],
+    "Transition/Blocks.lean": [
+      "Support",
+      "Transition.Mixed"
+    ],
+    "Transition/Bounds.lean": [
+      "Transition.Design",
+      "Transition.Lower"
+    ],
+    "Transition/Design.lean": [
+      "Transition.Words",
+      "Transition.Blocks",
+      "Mathlib.FieldTheory.Finite.GaloisField"
+    ],
+    "Transition/Identity.lean": [
+      "Transition.Blocks"
+    ],
+    "Transition/Limits.lean": [
+      "Transition.Design",
+      "Transition.Orders"
+    ],
+    "Transition/Lower.lean": [
+      "Transition.Blocks"
+    ],
+    "Transition/Mixed.lean": [
+      "Mathlib.Algebra.Order.Chebyshev",
+      "Mathlib.Basic.Real.Basic",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring"
+    ],
+    "Transition/Net.lean": [
+      "Transition.Blocks"
+    ],
+    "Transition/Orders.lean": [
+      "PrimeNumberTheoremAnd.Wiener",
+      "Mathlib.Data.Nat.Find",
+      "Mathlib.Data.Nat.Prime.Infinite"
+    ],
+    "Transition/Physical.lean": [
+      "Transition.Net",
+      "Transition.Limits"
+    ],
+    "Transition/Profile.lean": [
+      "Transition.Bounds",
+      "Transition.Limits"
+    ],
+    "Transition/Rigidity.lean": [
+      "Transition.Mixed"
+    ],
+    "Transition/Words.lean": [
+      "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+      "Mathlib.Algebra.Field.Basic",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Data.Fintype.Option",
+      "Mathlib.Data.Fintype.Prod",
+      "Mathlib.Data.Fintype.Sum",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "Transition.lean": [
+      "Transition.Identity",
+      "Transition.Rigidity",
+      "Transition.Physical",
+      "Transition.Profile"
+    ],
+    "Consequences.lean": [
+      "Transition"
+    ]
+  },
+  "lean": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "dependencies": {
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+  },
+  "root": "Transition",
+  "audit": "Audit",
+  "main": [
+    "Transition.transition",
+    "Transition.jump",
+    "Transition.fixedFinite",
+    "Transition.fixedOffset",
+    "Transition.floorRoot",
+    "Transition.supportLimit"
+  ],
+  "evidence": "../02_validation/v1.0/lean-build.log",
+  "build_sha256": "02608876cf6342a77c15898006dbff66b58d5fc280d3a105fcfce2e57cb1cf71",
+  "queries": 151,
+  "method": "Default Lake build in an isolated project with the nine pinned Git dependencies and the cache for the Mathlib imports. All 35 Lean files were built from source. The earlier base replay and separate check of Consequences are retained.",
+  "base_archive_sha256": "ade7f76ce2c1ae06c32763e20123376174516c3270d678b8fb3248486ee939ef",
+  "supplement": "Consequences",
+  "supplement_evidence": "../02_validation/v1.0/lean-consequences.txt",
+  "supplement_log_sha256": "f8d53a225272dee6a9acc1e76a57e4f6c3e4c293acffb11a55369488936986cd",
+  "lake_default_targets": [
+    "Transition",
+    "Audit",
+    "Consequences"
+  ],
+  "source_directory": "lean",
+  "previous_zip_sha256": "f74c7e8e86542d436699f1dabcc6f26974dad6c825e87e97b5109a264024fcc2",
+  "lake_evidence": "../02_validation/v1.0/lake-build.log",
+  "lake_build_sha256": "db35d0cfc37a4e280c6e7c6d9f96cccad9dfe37b5941e58f56be97ea79f31356",
+  "lake_jobs": 4041,
+  "lake_full_cache_sha256": "658baf8877c9ac8b9b9fea5cda2543a738d99453df0cfbd81594fe65d6365e8d",
+  "lake_full_build_sha256": "6f4112a8d7de678d91a9daaa84847cde6794628d7193b913f242dee3be849d86"
+}

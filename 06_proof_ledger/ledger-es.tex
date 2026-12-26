@@ -1,0 +1,77 @@
+\documentclass[spanish,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\newlength{\LeanCharWidth}
+\usepackage{amsmath,amssymb}
+\usepackage[spanish,es-noquoting,es-noshorthands,es-nodecimaldot,es-tabla]{babel}
+\usepackage{microtype,parskip}
+\usepackage{graphicx,float,caption}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{4\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{4\baselineskip}}{}{}
+\captionsetup{font=small,labelfont=bf}
+\urlstyle{same}
+\AtBeginDocument{\special{pdf:minorversion 7}}
+
+\hypersetup{pdflang=es-CL,colorlinks=true,urlcolor=blue,linkcolor=blue,pdftitle={Registro de pruebas de Un umbral de un vértice en el redondeo de particiones de aristas en cliques de grafos split},pdfauthor={Juan Pablo Traverso Gianini}}
+\title{Registro de pruebas de Un umbral de un vértice en el redondeo de particiones de aristas en cliques de grafos split}
+\author{Juan Pablo Traverso Gianini\\\small Investigador independiente, Santiago, Chile\\\small\href{mailto:jtraverso@gmail.com}{jtraverso@gmail.com}\quad\url{https://orcid.org/0009-0003-6068-4096}}
+\date{\normalsize Preprint 1.0 · 26 de diciembre de 2026\\[3pt]\small\url{https://doi.org/10.5281/zenodo.25645822}\\\small\url{https://github.com/jtraverso/split-clique-rounding}}
+\begin{document}\raggedbottom\maketitle
+
+
+\subsection{1. El grafo finito}
+
+\Needspace{7\baselineskip}\textbf{Proposición 2.1.} Bajo las hipótesis $q\ge2$ y $s\ge2q^2$, la construcción fraccionaria alcanza la cota dual. Los casos de igualdad identifican todas las columnas posibles de un soporte óptimo. Conservar una fila de anfitrión en el argumento de rango da el mínimo entero sin restricciones. Contar los pares de palabras que coinciden acota el número de transversales completas que pueden coexistir.
+
+{\raggedright \mbox{\texttt{Note.fractional}} · \mbox{\texttt{Note.support\_iff}} · \mbox{\texttt{Note.integral}} · \mbox{\texttt{Note.restrictedValue}}\par}
+
+\textbf{Identidad (2).} Para $3\le k\le s$, completar una familia factible da una cota superior del coste. Recíprocamente, el ahorro de una partición admisible no puede superar el máximo sobre los bloques extraídos. Lean expresa la realización del óptimo mediante el elemento máximo del conjunto de ahorros factibles.
+
+{\raggedright \mbox{\texttt{Transition.feasible}} · \mbox{\texttt{Transition.extract}} · \mbox{\texttt{Transition.packingIdentity}}\par}
+
+\subsection{2. El orden crítico}
+
+\Needspace{7\baselineskip}\textbf{Lema 4.1 y (4).} La estimación de incidencias contabiliza el exceso de longitud de cada bloque. Cuando $v=R^2-1$ y $k=R+1$, la restricción se reduce a $2b+X\le R(R-1)$. Bajo la condición $W(R+1)>s+R$, alcanzar la cota superior del ahorro obliga a que cada tamaño sea $R+1$, cada grado sea $R/2$ y cada par de bloques distintos se corte en un punto.
+
+{\raggedright \mbox{\texttt{SplitSupport.incidence}} · \mbox{\texttt{SplitSupport.mixedSavings}} · \mbox{\texttt{SplitSupport.critical}} · \mbox{\texttt{SplitSupport.rigidSizes}} · \mbox{\texttt{SplitSupport.rigidIncidence}}\par}
+
+\Needspace{7\baselineskip}\textbf{Proposición 5.1.} Para una potencia de primo $P\ge4$ usamos $R=P^2$. Las palabras lineales realizan el coste de la construcción de (5), una cota superior del mínimo. Los polinomios cuadráticos sin raíces dan la cota superior de (6). La estimación de incidencias da la inferior aun cuando varían los tamaños. En característica dos las dos construcciones necesarias para la comparación tienen $R^2-1$ y $\binom R2$ bloques, respectivamente. Solo se certifica la optimalidad de la segunda para su objetivo.
+
+{\raggedright \mbox{\texttt{Transition.linearSize}} · \mbox{\texttt{Transition.quadSize}} · \mbox{\texttt{Transition.badCount}} · \mbox{\texttt{Transition.goodCount}} · \mbox{\texttt{Transition.recover}} · \mbox{\texttt{Transition.design}} · \mbox{\texttt{Transition.attainable}} · \mbox{\texttt{Transition.lower}} · \mbox{\texttt{Transition.exactEven}}\par}
+
+\clearpage
+
+\subsection{3. De las potencias de primo a todo orden grande}
+
+\textbf{Elección de parámetros.} La mayor potencia de primo estrictamente menor que $u=\lfloor n^{1/4}\rfloor$ da el mismo valor de la función sumatoria de von Mangoldt en $P$ y $u-1$. El teorema débil de los números primos da $P^4/n\to1$. La prueba formal usa límites superiores estrictos en las sumas.
+
+{\raggedright \mbox{\texttt{WeakPNT}} · \mbox{\texttt{Transition.parSpec}} · \mbox{\texttt{Transition.equalSum}} · \mbox{\texttt{Transition.rootRatio}} · \mbox{\texttt{Transition.scale}}\par}
+
+\textbf{Orden exacto.} Cada hoja añadida fuerza una arista en toda partición. Al retirar esas aristas se conserva la optimalidad sobre el grafo inicial y no cambia la condición de pertenencia al soporte para las cliques originales. Los costes ordinarios y los restringidos reciben así la misma corrección aditiva.
+
+{\raggedright \mbox{\texttt{Note.Pad.padCP}} · \mbox{\texttt{Note.Pad.padFrac}} · \mbox{\texttt{Note.Pad.oldOpt}} · \mbox{\texttt{Transition.pricePad}} · \mbox{\texttt{Transition.graphData}} · \mbox{\texttt{Transition.data}}\par}
+
+\Needspace{7\baselineskip}\textbf{Teorema 1.1.} Las dos construcciones y la cota inferior crítica dan los dos primeros límites. Si $t$ tiende a infinito, la monotonía permite usar el incremento menor $\min(t,P)$ antes de aplicar la cota de incidencias. Al normalizar por el número de aristas se obtiene el tercer límite. La diferencia entre los dos primeros límites, junto con $m/n^2\to1/2$, da el salto.
+
+{\raggedright \mbox{\texttt{Transition.lowCost}} · \mbox{\texttt{Transition.midCost}} · \mbox{\texttt{Transition.highCost}} · \mbox{\texttt{Transition.normPrice}} · \mbox{\texttt{Transition.cpLimit}} · \mbox{\texttt{Transition.gapLimit}} · \mbox{\texttt{Transition.transition}} · \mbox{\texttt{Transition.jump}}\par}
+
+\Needspace{7\baselineskip}\textbf{Corolario 6.1 y los otros dos umbrales.} La estimación finita acota el ahorro respecto de $M$. La asintótica divide por el número efectivo de aristas tras añadir las hojas. Tanto al tomar la raíz cuadrada entera del orden como al prohibir los bloques parciales, el cociente tiende a uno.
+
+{\raggedright \mbox{\texttt{Transition.fixedFinite}} · \mbox{\texttt{Transition.fixedOffset}} · \mbox{\texttt{Transition.floorRoot}} · \mbox{\texttt{Transition.supportLimit}}\par}
+
+\textbf{Alcance.} La tabla se verifica por separado para $R=16,64$. Los cálculos adicionales para $R=25,49$ comprueban las cotas en característica impar. El perfil límite para $t\ge2$ fijo y el mínimo exacto en $R$ quedan abiertos en este análisis.
+\end{document}

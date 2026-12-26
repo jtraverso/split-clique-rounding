@@ -1,0 +1,39 @@
+{
+  "baseline": "Preprint 1.0 before final copyediting",
+  "documents": {
+    "support-en.md": {
+      "original": "f8b69775e1fcd5e4a80d82db631db901c8db570f8068b7f6484d133807457591",
+      "output": "5c971877f997fb230b15bb90d68ade73c88f7aac2af904107cc347e1e2a02445",
+      "tables_identical": true,
+      "display_math_identical": true,
+      "all_math_tokens_preserved": true,
+      "code_spans_identical": true
+    },
+    "support-es.md": {
+      "original": "f7c8f43bb8e3d57d731e85e5416b85162f6824d29cfcdd3f91b698810103d466",
+      "output": "958c822bc342399376463bbb1ce2e2cbe9598874533dca87025de4c6c46687c7",
+      "tables_identical": true,
+      "display_math_identical": true,
+      "all_math_tokens_preserved": true,
+      "code_spans_identical": true
+    },
+    "ledger-en.md": {
+      "original": "220bb32f8866358235731ab5dc036bd8b3accb03f933247398eeeaa536c48790",
+      "output": "220bb32f8866358235731ab5dc036bd8b3accb03f933247398eeeaa536c48790",
+      "tables_identical": true,
+      "display_math_identical": true,
+      "all_math_tokens_preserved": true,
+      "code_spans_identical": true
+    },
+    "ledger-es.md": {
+      "original": "92ff085ab3db3fed0dd65a7b29686c1627119dc8e873240196dda1e5059cb8cf",
+      "output": "92ff085ab3db3fed0dd65a7b29686c1627119dc8e873240196dda1e5059cb8cf",
+      "tables_identical": true,
+      "display_math_identical": true,
+      "all_math_tokens_preserved": true,
+      "code_spans_identical": true
+    }
+  },
+  "manual_review": "References follow the order of first citation. The sharpness remark now follows Corollary 6.1. The disclosure and inventory in Appendix A have been revised in both languages. The hypotheses, proofs, and Lean archive are unchanged.",
+  "unresolved_queries": []
+}

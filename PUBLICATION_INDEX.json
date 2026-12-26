@@ -1,0 +1,39 @@
+{
+  "title": "A One-Vertex Threshold for Rounding Clique Partitions of Split Graphs",
+  "author": "Juan Pablo Traverso Gianini",
+  "version": "1.0",
+  "edition_date": "2026-12-26",
+  "repository": "https://github.com/jtraverso/split-clique-rounding",
+  "doi": "10.5281/zenodo.25645822",
+  "doi_status_at_audit": "reserved",
+  "documents": {
+    "support": {
+      "en": [
+        "01_manuscript/support-en.pdf",
+        "01_manuscript/support-en.md",
+        "01_manuscript/support-en.tex"
+      ],
+      "es": [
+        "01_manuscript/support-es.pdf",
+        "01_manuscript/support-es.md",
+        "01_manuscript/support-es.tex"
+      ]
+    },
+    "ledger": {
+      "en": [
+        "06_proof_ledger/ledger-en.pdf",
+        "06_proof_ledger/ledger-en.md",
+        "06_proof_ledger/ledger-en.tex"
+      ],
+      "es": [
+        "06_proof_ledger/ledger-es.pdf",
+        "06_proof_ledger/ledger-es.md",
+        "06_proof_ledger/ledger-es.tex"
+      ]
+    }
+  },
+  "audit": "02_validation/v1.0/AUDIT_RESULT.json",
+  "formalization": "05_formalization/FREEZE.json",
+  "archive": "05_formalization/split-clique-rounding-lean-v1.0.zip",
+  "integrity": "04_integrity/SHA256SUMS"
+}

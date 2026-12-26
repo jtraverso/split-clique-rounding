@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "scope": "Preprint 1.0, final public edition",
+  "editorial": "EDITORIALLY_READY",
+  "audit_date": "2026-12-26",
+  "doi": "10.5281/zenodo.25645822",
+  "doi_status_at_audit": "Reserved. Not submitted.",
+  "public_release_authorized": true,
+  "manuscript_languages": [
+    "en",
+    "es"
+  ],
+  "gates": {
+    "scope_and_attribution": "PASS",
+    "protected_math": "PASS",
+    "bilingual_parity": "PASS",
+    "four_tex_sources": "PASS",
+    "rendered_pages": "PASS",
+    "table_examples": "PASS",
+    "attachments": "PASS",
+    "lean_replay": "PASS",
+    "axiom_checks": "PASS",
+    "citation_metadata": "PASS",
+    "printed_links": "PASS",
+    "bibliography_http": "PASS",
+    "certo_certificates": "PASS",
+    "lean_appendix": "PASS",
+    "lake_default_build": "PASS"
+  },
+  "formalization": {
+    "root": "Transition",
+    "driver": "Audit",
+    "archive_sha256": "9bbb3c85653be5c8d015eb09e75902aa2c40b98a9049d15328c46bca53c28040",
+    "compiler": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "modules": 35,
+    "queries": 151,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "endpoints": [
+      "Transition.transition",
+      "Transition.jump",
+      "Transition.fixedFinite",
+      "Transition.fixedOffset",
+      "Transition.floorRoot",
+      "Transition.supportLimit"
+    ],
+    "build": "Lake default build of Transition, Audit and Consequences, plus the original base replay and supplementary check"
+  },
+  "limits": [
+    "Internal audit, without independent peer review or certification of priority"
+  ],
+  "evidence": [
+    "lake-build.log",
+    "EDITORIAL_AUDIT.md",
+    "PRIORITY.md",
+    "semantic-diff.json",
+    "BILINGUAL_QA.json",
+    "PDF_QA.json",
+    "lean-build.log",
+    "lean-axioms.txt",
+    "examples.log",
+    "lean-consequences.txt",
+    "LINKS.json",
+    "certo.log",
+    "doi-reservation.json",
+    "../../05_formalization/FREEZE.json"
+  ]
+}

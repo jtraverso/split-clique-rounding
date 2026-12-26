@@ -1,0 +1,30 @@
+{
+  "title": "A One-Vertex Threshold for Rounding Clique Partitions of Split Graphs",
+  "description": "Rounding an optimal fractional edge-clique partition of a split graph using supported subcliques can cost an additional (1/4 + o(1)) n squared pieces when the minimum size of the extra subcliques increases by one. The unrestricted integrality gap on the same graphs is asymptotically linear. The preprint includes a Lean proof.",
+  "creators": [
+    {
+      "name": "Traverso Gianini, Juan Pablo",
+      "affiliation": "Independent researcher, Santiago, Chile",
+      "orcid": "0009-0003-6068-4096"
+    }
+  ],
+  "language": "eng",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-26",
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jtraverso/split-clique-rounding",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "keywords": [
+    "Edge-clique partitions",
+    "Split graphs",
+    "Fractional rounding",
+    "Packing designs"
+  ]
+}

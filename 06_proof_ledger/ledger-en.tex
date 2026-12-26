@@ -1,0 +1,77 @@
+\documentclass[english,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\newlength{\LeanCharWidth}
+\usepackage{amsmath,amssymb}
+\usepackage[english]{babel}
+\usepackage{microtype,parskip}
+\usepackage{graphicx,float,caption}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{4\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{4\baselineskip}}{}{}
+\captionsetup{font=small,labelfont=bf}
+\urlstyle{same}
+\AtBeginDocument{\special{pdf:minorversion 7}}
+
+\hypersetup{pdflang=en-US,colorlinks=true,urlcolor=blue,linkcolor=blue,pdftitle={Proof ledger for A One-Vertex Threshold for Rounding Clique Partitions of Split Graphs},pdfauthor={Juan Pablo Traverso Gianini}}
+\title{Proof ledger for A One-Vertex Threshold for Rounding Clique Partitions of Split Graphs}
+\author{Juan Pablo Traverso Gianini\\\small Independent researcher, Santiago, Chile\\\small\href{mailto:jtraverso@gmail.com}{jtraverso@gmail.com}\quad\url{https://orcid.org/0009-0003-6068-4096}}
+\date{\normalsize Preprint 1.0 · December 26, 2026\\[3pt]\small\url{https://doi.org/10.5281/zenodo.25645822}\\\small\url{https://github.com/jtraverso/split-clique-rounding}}
+\begin{document}\raggedbottom\maketitle
+
+
+\subsection{1. The finite graph}
+
+\Needspace{7\baselineskip}\textbf{Proposition 2.1.} Under $q\ge2$ and $s\ge2q^2$, the fractional construction saturates the dual bound. The equality cases identify every possible column in an optimal support. Keeping one host row in the rank argument gives the unrestricted integral minimum. Counting colliding pairs of words bounds the number of full transversals that can coexist.
+
+{\raggedright \mbox{\texttt{Note.fractional}} · \mbox{\texttt{Note.support\_iff}} · \mbox{\texttt{Note.integral}} · \mbox{\texttt{Note.restrictedValue}}\par}
+
+\textbf{Identity (2).} For $3\le k\le s$, completing any feasible family gives an upper bound on the price. Conversely the savings of a legal partition cannot exceed the maximum over the extracted blocks. Lean expresses attainment as a greatest element of the set of feasible savings.
+
+{\raggedright \mbox{\texttt{Transition.feasible}} · \mbox{\texttt{Transition.extract}} · \mbox{\texttt{Transition.packingIdentity}}\par}
+
+\subsection{2. The critical order}
+
+\Needspace{7\baselineskip}\textbf{Lemma 4.1 and (4).} The incidence estimate charges the excess length of each block. When $v=R^2-1$ and $k=R+1$, the budget becomes $2b+X\le R(R-1)$. With $W(R+1)>s+R$, attaining the upper bound on savings forces every size to equal $R+1$, every degree to equal $R/2$ and each pair of distinct blocks to meet once.
+
+{\raggedright \mbox{\texttt{SplitSupport.incidence}} · \mbox{\texttt{SplitSupport.mixedSavings}} · \mbox{\texttt{SplitSupport.critical}} · \mbox{\texttt{SplitSupport.rigidSizes}} · \mbox{\texttt{SplitSupport.rigidIncidence}}\par}
+
+\Needspace{7\baselineskip}\textbf{Proposition 5.1.} For a prime power $P\ge4$ we use $R=P^2$. Linear words attain the construction cost in (5), an upper bound for the minimum. Root-free quadratics yield the upper bound in (6). The incidence estimate supplies its lower bound even when sizes vary. In characteristic two the two constructions needed for the comparison have $R^2-1$ and $\binom R2$ blocks, respectively. Only the latter is certified optimal for the corresponding objective.
+
+{\raggedright \mbox{\texttt{Transition.linearSize}} · \mbox{\texttt{Transition.quadSize}} · \mbox{\texttt{Transition.badCount}} · \mbox{\texttt{Transition.goodCount}} · \mbox{\texttt{Transition.recover}} · \mbox{\texttt{Transition.design}} · \mbox{\texttt{Transition.attainable}} · \mbox{\texttt{Transition.lower}} · \mbox{\texttt{Transition.exactEven}}\par}
+
+\clearpage
+
+\subsection{3. From prime powers to every large order}
+
+\textbf{Choice of parameters.} The largest prime power strictly below $u=\lfloor n^{1/4}\rfloor$ gives equal summatory von Mangoldt functions at $P$ and $u-1$. The weak prime number theorem gives $P^4/n\to1$. The formal proof uses strict upper limits in the sums.
+
+{\raggedright \mbox{\texttt{WeakPNT}} · \mbox{\texttt{Transition.parSpec}} · \mbox{\texttt{Transition.equalSum}} · \mbox{\texttt{Transition.rootRatio}} · \mbox{\texttt{Transition.scale}}\par}
+
+\textbf{Exact order.} Every added leaf forces an edge in every partition. Removing those edges preserves optimality on the original graph and leaves the support condition on all old cliques unchanged. This gives the same additive correction for the ordinary and restricted costs.
+
+{\raggedright \mbox{\texttt{Note.Pad.padCP}} · \mbox{\texttt{Note.Pad.padFrac}} · \mbox{\texttt{Note.Pad.oldOpt}} · \mbox{\texttt{Transition.pricePad}} · \mbox{\texttt{Transition.graphData}} · \mbox{\texttt{Transition.data}}\par}
+
+\Needspace{7\baselineskip}\textbf{Theorem 1.1.} The two constructions and the critical lower bound give the first two limits. For diverging $t$, monotonicity permits the smaller offset $\min(t,P)$ before applying the incidence bound. Normalizing by the edge count gives the third limit. Subtracting the first two limits and using $m/n^2\to1/2$ gives the jump.
+
+{\raggedright \mbox{\texttt{Transition.lowCost}} · \mbox{\texttt{Transition.midCost}} · \mbox{\texttt{Transition.highCost}} · \mbox{\texttt{Transition.normPrice}} · \mbox{\texttt{Transition.cpLimit}} · \mbox{\texttt{Transition.gapLimit}} · \mbox{\texttt{Transition.transition}} · \mbox{\texttt{Transition.jump}}\par}
+
+\Needspace{7\baselineskip}\textbf{Corollary 6.1 and the two other thresholds.} The finite estimate bounds the loss from $M$. The asymptotic estimate divides by the actual number of edges after padding. Taking the integer square root of the graph order or forbidding partial blocks gives limiting ratio one.
+
+{\raggedright \mbox{\texttt{Transition.fixedFinite}} · \mbox{\texttt{Transition.fixedOffset}} · \mbox{\texttt{Transition.floorRoot}} · \mbox{\texttt{Transition.supportLimit}}\par}
+
+\textbf{Scope.} The table is checked independently at $R=16,64$. Additional computations at $R=25,49$ check the odd-characteristic bounds. The limiting profile for fixed $t\ge2$ and the exact minimum at $R$ remain open in this analysis.
+\end{document}
