@@ -2,7 +2,7 @@
 
 **Juan Pablo Traverso Gianini · Preprint 1.0 · December 26, 2026**
 
-[ORCID 0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096) · [DOI 10.5281/zenodo.25645822](https://doi.org/10.5281/zenodo.25645822) · [Edition record](PUBLICATION_INDEX.json)
+[ORCID 0009-0003-6068-4096](https://orcid.org/0009-0003-6068-4096) · [DOI 10.5281/zenodo.25645822](https://doi.org/10.5281/zenodo.25645822) · [Read on alphaXiv](https://www.alphaxiv.org/abs/2612.split-graphs-clique-partition-rounding) · [Edition record](PUBLICATION_INDEX.json)
 
 An optimal fractional partition assigns each edge total weight one. Suppose we round it using whole cliques from any optimal support, single edges, and subcliques of supported cliques with at least $k$ vertices. How much can one additional vertex in the size requirement cost?
 
